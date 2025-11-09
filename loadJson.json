@@ -1,0 +1,147 @@
+{
+  "SettingModel": {
+    "version": 5,
+    "skel": "CH0166_home.skel",
+    "atlas": "CH0166_home.atlas",
+    "eyeTouch": "Touch_Me",
+    "idol": "Idle_01",
+    "x": 755,
+    "y": 800,
+    "scale": 0.45,
+    "angle": 0,
+    "bgmVolume": 0.1,
+    "talkVolume": 0.5,
+    "showTouch": false,
+    "panelDisplay": false,
+    "showTalkDialog": true,
+    "textX": 910,
+    "textY": 420,
+    "textSize": 16,
+    "autoTalk": 0,
+    "resolution": "2k",
+    "startAnimation": "Start_Idle_01",
+    "startScene": true,
+    "language": "Bahasa Indonesia"
+  },
+  "EventInfos": [
+    {
+      "BoneName": "Chest",
+      "Width": 1500,
+      "Height": 800,
+      "Animations": [
+        "Talk_01_M",
+        "Talk_02_M",
+        "Talk_03_M",
+        "Talk_04_M",
+        "Talk_05_M"
+      ],
+      "AnimationIndex": 10,
+      "TextIndex": 0,
+      "ClickType": "pointerdown",
+      "EmptyAnimation": true
+    },
+
+    {
+      "BoneName": "bone9b",
+      "Width": 800,
+      "Height": 500,
+      "Animations": ["Pat_01_M"],
+      "AnimationIndex": 20,
+      "TextIndex": 0,
+      "ClickType": "pointerdown",
+      "EmptyAnimation": false
+    }
+  ],
+  "AnimationsTexts": {
+    "中文": {
+      "Sound/CH0166_MemorialLobby_1_1": "一、二、三、四、五、六。好嘞！",
+      "Sound/CH0166_MemorialLobby_1_2": "六只小鸭全都在！",
+      "Sound/CH0166_MemorialLobby_1_3": "妈妈的话要乖乖听好，听见没？",
+      "Sound/CH0166_MemorialLobby_2_1": "鸭妈妈好像也没事了。",
+      "Sound/CH0166_MemorialLobby_2_2": "这样就算圆满解决啦！",
+      "Sound/CH0166_MemorialLobby_3_1": "你、你你你……你在说什么啊！！",
+      "Sound/CH0166_MemorialLobby_3_2": "老师，这话是不是有点失礼？",
+      "Sound/CH0166_MemorialLobby_3_3": "诶？……啊！？那个……",
+      "Sound/CH0166_MemorialLobby_4_1": "啊、啊啊！原、原来是指这个啊！？",
+      "Sound/CH0166_MemorialLobby_4_2": "当、当然！我可是队长！这点事必须做到！",
+      "Sound/CH0166_MemorialLobby_5_1": "（老师到底是口误，还是故意的……？）",
+      "Sound/CH0166_MemorialLobby_5_2": "（不管哪种都很气人！故意的话更火大！！）",
+      "Sound/CH0166_MemorialLobby_5_3": "（难、难道真是故意的……？）"
+    },
+    "日本語": {
+      "Sound/CH0166_MemorialLobby_1_1": "いち、に、さん、し、ご、ろく。よしっ！",
+      "Sound/CH0166_MemorialLobby_1_2": "六羽ともちゃんと全員いるわね！",
+      "Sound/CH0166_MemorialLobby_1_3": "ママの言うことはちゃんと聞いときなさいよ、あんたたち。",
+      "Sound/CH0166_MemorialLobby_2_1": "母アヒルももう大丈夫そうね。",
+      "Sound/CH0166_MemorialLobby_2_2": "これで一件落着、っと！",
+      "Sound/CH0166_MemorialLobby_3_1": "な、ななな……なに言ってんのよ！！",
+      "Sound/CH0166_MemorialLobby_3_2": "先生、それってちょっと失礼じゃない？",
+      "Sound/CH0166_MemorialLobby_3_3": "え？……あっ！？えっと……",
+      "Sound/CH0166_MemorialLobby_4_1": "あ、ああっ！そ、そういうことね！？",
+      "Sound/CH0166_MemorialLobby_4_2": "も、もちろん！リーダーだもの！この程度できないとダメじゃない！",
+      "Sound/CH0166_MemorialLobby_5_1": "（先生ってば、ホントに言い間違えただけ？それともワザと……？）",
+      "Sound/CH0166_MemorialLobby_5_2": "（どっちにしろ腹立つわね！わざとだったらもっとムカつくし！！）",
+      "Sound/CH0166_MemorialLobby_5_3": "（まさか、わざとだったり……するのかしら……？）"
+    },
+    "English": {
+      "Sound/CH0166_MemorialLobby_1_1": "One, two, three, four, five, six. All set!",
+      "Sound/CH0166_MemorialLobby_1_2": "All six ducklings are accounted for!",
+      "Sound/CH0166_MemorialLobby_1_3": "Listen to Mama, you lot—no slacking!",
+      "Sound/CH0166_MemorialLobby_2_1": "Mama duck looks fine now too.",
+      "Sound/CH0166_MemorialLobby_2_2": "Case closed, just like that!",
+      "Sound/CH0166_MemorialLobby_3_1": "Wh-wh-wh… what are you saying!!",
+      "Sound/CH0166_MemorialLobby_3_2": "Sensei, isn’t that a bit rude?",
+      "Sound/CH0166_MemorialLobby_3_3": "Huh? …Ah!? Um…",
+      "Sound/CH0166_MemorialLobby_4_1": "O-ohhh! S-so that’s what you meant!?",
+      "Sound/CH0166_MemorialLobby_4_2": "O-of course! I’m the leader—gotta handle at least this much!",
+      "Sound/CH0166_MemorialLobby_5_1": "(Was Sensei just misspeaking… or doing it on purpose…?)",
+      "Sound/CH0166_MemorialLobby_5_2": "(Either way it’s annoying! If it was intentional I’d be even madder!!)",
+      "Sound/CH0166_MemorialLobby_5_3": "(Could it… actually have been on purpose…?)"
+    },
+    "Tiếng Việt": {
+      "Sound/CH0166_MemorialLobby_1_1": "Một, hai, ba, bốn, năm, sáu. Xong!",
+      "Sound/CH0166_MemorialLobby_1_2": "Đủ cả sáu chú vịt con rồi!",
+      "Sound/CH0166_MemorialLobby_1_3": "Nghe lời mẹ, đừng có trốn nhé!",
+      "Sound/CH0166_MemorialLobby_2_1": "Mẹ vịt cũng đã ổn rồi.",
+      "Sound/CH0166_MemorialLobby_2_2": "Vậy là xong việc!",
+      "Sound/CH0166_MemorialLobby_3_1": "Anh… anh đang nói gì vậy!!",
+      "Sound/CH0166_MemorialLobby_3_2": "Thầy, nói thế hơi bất lịch sự đấy?",
+      "Sound/CH0166_MemorialLobby_3_3": "Hả? …Á!? Ờ thì…",
+      "Sound/CH0166_MemorialLobby_4_1": "À… à ra là thế!?",
+      "Sound/CH0166_MemorialLobby_4_2": "Đ-đương nhiên rồi! Là đội trưởng mà, phải làm được chứ!",
+      "Sound/CH0166_MemorialLobby_5_1": "(Thầy vừa nhầm lời… hay cố tình vậy…?)",
+      "Sound/CH0166_MemorialLobby_5_2": "(Dù sao cũng tức! Nếu cố ý thì càng điên tiết!!)",
+      "Sound/CH0166_MemorialLobby_5_3": "(Chẳng lẽ… thật sự cố tình…?)"
+    },
+    "Русский": {
+      "Sound/CH0166_MemorialLobby_1_1": "Раз, два, три, четыре, пять, шесть. Готово!",
+      "Sound/CH0166_MemorialLobby_1_2": "Все шесть утят на месте!",
+      "Sound/CH0166_MemorialLobby_1_3": "Слушайтесь маму, детки, без пакостей!",
+      "Sound/CH0166_MemorialLobby_2_1": "Мама-утка тоже в порядке, похоже.",
+      "Sound/CH0166_MemorialLobby_2_2": "Вопрос исчерпан!",
+      "Sound/CH0166_MemorialLobby_3_1": "Ч-ч-что ты вообще говоришь!!",
+      "Sound/CH0166_MemorialLobby_3_2": "Сэнсэй, это немень грубо?",
+      "Sound/CH0166_MemorialLobby_3_3": "А? …А-а!.. э-э…",
+      "Sound/CH0166_MemorialLobby_4_1": "А-аа! Т-так вы о том!?",
+      "Sound/CH0166_MemorialLobby_4_2": "К-конечно! Я ведь лидер — должна справляться!",
+      "Sound/CH0166_MemorialLobby_5_1": "(Сэнсэй просто оговорился… или специально…?)",
+      "Sound/CH0166_MemorialLobby_5_2": "(В любом случае бесит! Если специально — ещё хуже!!)",
+      "Sound/CH0166_MemorialLobby_5_3": "(Неужели… действительно нарочно…?)"
+    },
+    "Bahasa Indonesia": {
+      "Sound/CH0166_MemorialLobby_1_1": "Satu, dua, tiga, empat, lima, enam. Sip!",
+      "Sound/CH0166_MemorialLobby_1_2": "Enam-enamnya udah kumpul semua, ya!",
+      "Sound/CH0166_MemorialLobby_1_3": "Kalian harus nurut ya kata Mama, dengerin!",
+      "Sound/CH0166_MemorialLobby_2_1": "Mama bebeknya juga kayaknya udah oke.",
+      "Sound/CH0166_MemorialLobby_2_2": "Sip, kelar deh urusannya!",
+      "Sound/CH0166_MemorialLobby_3_1": "A, ap-apaan... Kamu ngomong apa barusan!!",
+      "Sound/CH0166_MemorialLobby_3_2": "Sensei, omongan kamu tadi agak gimana gitu, 'kan?",
+      "Sound/CH0166_MemorialLobby_3_3": "Eh? …Hah!? Duh...",
+      "Sound/CH0166_MemorialLobby_4_1": "A, oooh! J, jadi maksudnya itu!?",
+      "Sound/CH0166_MemorialLobby_4_2": "I, iyalah! Aku kan leader! Gini doang sih harus bisa, 'kan!",
+      "Sound/CH0166_MemorialLobby_5_1": "(Sensei barusan beneran kepleset lidah, apa sengaja ngeledek, ya...?)",
+      "Sound/CH0166_MemorialLobby_5_2": "(Sama-sama bikin kesel sih! Tapi kalo sengaja tuh makin bikin darting!!)",
+      "Sound/CH0166_MemorialLobby_5_3": "(Jangan-jangan... beneran disengaja lagi...?)"
+    }
+  }
+}
